@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Prabhat Ranjan 👋
 
-<!--
-**prabhat-ranjan-kiit/prabhat-ranjan-kiit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **2nd-Year Computer Science Student at KIIT University**
+📍 Bhubaneswar, India
+💻 Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I am building a strong foundation in Computer Science and learning how software and technology can be used to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- Studying Computer Science at KIIT University
+- Learning programming and software development concepts
+- Building small practice projects to improve my coding skills
+- Exploring opportunities to learn from students, professionals and mentors
+
+## Interests
+
+- Software Development
+- Programming and Problem Solving
+- New Technologies
+- Building Useful Projects
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/prabhat-ranjan-kiit/
+
+---
+
+*Open to connecting and learning from people in technology.*
